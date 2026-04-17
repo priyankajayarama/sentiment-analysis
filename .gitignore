@@ -1,0 +1,24 @@
+# Model artifacts
+best_model.h5
+tokenizer.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data (large files)
+data/*.csv
+
+# OS
+.DS_Store
